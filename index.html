@@ -4,83 +4,76 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Marblism Atlanta</title>
-<meta name="description" content="Marblism Atlanta, Jan 4 to Apr 3, 2027: billboards via Brex and Billups, WSB radio, Gwinnett Stripers, Monahan PR, influencers, conventions, parks and coffee shops. $133K marketing spend plus $65K approved by Brex.">
+<meta name="description" content="Marblism Atlanta, Jan 4 to Apr 3, 2027. $133K total: Brex pays $65K for billboards and an LED truck, we pay $68K for radio, baseball, PR, influencers and events.">
 <meta name="theme-color" content="#fbf9f3">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
   @font-face{font-family:"Slussen";src:url("fonts/Slussen-Compressed-Black.woff2") format("woff2");font-weight:900;font-display:swap}
-  :root{
-    --display:"Slussen","Inter",sans-serif;
-    --sans:"Inter",-apple-system,BlinkMacSystemFont,sans-serif;
-    --paper:#fbf9f3;--ink:#111110;--muted:#716e66;--line:#e4e0d3;--yellow:#ffd400;
-  }
+  :root{--display:"Slussen","Inter",sans-serif;--sans:"Inter",-apple-system,BlinkMacSystemFont,sans-serif;--paper:#fbf9f3;--ink:#111110;--muted:#716e66;--line:#e4e0d3;--yellow:#ffd400}
   *{box-sizing:border-box;margin:0;padding:0}
   body{background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased}
   ::selection{background:var(--yellow)}
-  .wrap{max-width:720px;margin:0 auto;padding:32px 20px 64px}
-
-  .top{display:flex;align-items:center;justify-content:space-between;margin-bottom:48px}
+  .wrap{max-width:720px;margin:0 auto;padding:32px 16px 64px}
+  .top{display:flex;align-items:center;justify-content:space-between;margin-bottom:44px}
   .top img{height:22px;display:block}
   .top span{font-size:12px;font-weight:600;color:var(--muted);letter-spacing:.06em;text-transform:uppercase}
-
-  h1{font-family:var(--display);font-weight:900;text-transform:uppercase;font-size:clamp(44px,9vw,84px);line-height:.95;margin-bottom:16px}
-  .sub{font-size:18px;font-weight:500;margin-bottom:32px}
-
-  .stats{display:grid;grid-template-columns:repeat(3,1fr);border:2px solid var(--ink);margin-bottom:56px}
-  .stats div{padding:14px 14px 12px;border-right:2px solid var(--ink)}
-  .stats div:last-child{border-right:0}
-  .stats div:first-child{background:var(--ink);color:var(--yellow)}
-  .stats strong{display:block;font-family:var(--display);font-weight:900;font-size:40px;line-height:1}
-  .stats small{font-size:12px;font-weight:600}
-
+  h1{font-family:var(--display);font-weight:900;text-transform:uppercase;font-size:clamp(44px,9vw,84px);line-height:.95;margin-bottom:14px}
+  .sub{font-size:19px;font-weight:500;margin-bottom:28px}
+  h2{font-family:var(--display);font-weight:900;text-transform:uppercase;font-size:clamp(28px,5vw,40px);line-height:1;padding-bottom:10px;border-bottom:2px solid var(--ink);margin-bottom:16px}
   section{margin-bottom:52px}
-  h2{display:flex;align-items:center;gap:12px;font-family:var(--display);font-weight:900;text-transform:uppercase;font-size:clamp(28px,5vw,40px);line-height:1;padding-bottom:12px;border-bottom:2px solid var(--ink);margin-bottom:6px;flex-wrap:wrap;row-gap:8px}
-  h2>span:nth-child(2){min-width:0;overflow-wrap:anywhere}
-  h2 .n{font-size:.7em;background:var(--ink);color:var(--yellow);padding:4px 8px 2px;line-height:1}
-  h2 .cost{margin-left:auto;font-size:.75em;background:var(--yellow);padding:4px 8px 2px}
 
-  ul{list-style:none}
-  li{position:relative;padding:11px 0 11px 28px;border-bottom:1px solid var(--line)}
-  li::before{content:"→";position:absolute;left:4px;top:11px;font-weight:700}
+  .total{border:2px solid var(--ink);padding:18px;margin-bottom:52px}
+  .total .big{font-family:var(--display);font-weight:900;font-size:clamp(56px,14vw,96px);line-height:.9}
+  .total .big small{font-family:var(--sans);font-size:15px;font-weight:600;margin-left:8px;vertical-align:middle}
+  .bar{display:flex;height:44px;margin:16px 0 10px;border:2px solid var(--ink)}
+  .bar div{display:flex;align-items:center;padding:0 10px;font-weight:700;font-size:14px;white-space:nowrap;overflow:hidden}
+  .bar .b{background:var(--yellow);width:48.9%;border-right:2px solid var(--ink)}
+  .bar .u{background:var(--ink);color:var(--paper);width:51.1%}
+  .legend{display:grid;grid-template-columns:1fr 1fr;gap:12px;font-size:14.5px}
+  .legend b{display:block;font-size:17px}
+  .legend .sw{display:inline-block;width:12px;height:12px;border:2px solid var(--ink);margin-right:6px;vertical-align:-1px}
+
+  .cards{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .card{border:2px solid var(--ink);padding:14px 14px 12px;background:#fff;display:flex;flex-direction:column}
+  .card.brex{background:#fff8cc}
+  .ct{display:flex;align-items:baseline;gap:8px}
+  .ct .num{font-size:12px;font-weight:700;color:var(--muted)}
+  .ct h3{font-family:var(--display);font-weight:900;text-transform:uppercase;font-size:26px;line-height:1;flex:1;min-width:0}
+  .ct strong{font-size:17px;white-space:nowrap}
+  .who{align-self:flex-start;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;padding:2px 7px;margin:8px 0 6px;border:1px solid var(--ink)}
+  .brex .who{background:var(--yellow)}
+  .us .who{background:var(--ink);color:var(--paper)}
+  .card p{font-size:15px;flex:1}
+  details{margin-top:10px;font-size:14px}
+  summary{cursor:pointer;font-weight:700;font-size:13px;text-transform:uppercase;letter-spacing:.05em}
+  details ul{list-style:none;margin-top:6px}
+  details li{padding:6px 0;border-top:1px solid var(--line)}
 
   .months{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
-  .months div{border:1px solid var(--ink);padding:12px 12px 10px;font-size:14px;line-height:1.45}
-  .months b{display:block;font-family:var(--display);font-weight:900;font-size:24px;text-transform:uppercase;line-height:1;margin-bottom:6px}
+  .months div{border:2px solid var(--ink);padding:12px;font-size:14px}
+  .months b{display:block;font-family:var(--display);font-weight:900;font-size:26px;text-transform:uppercase;line-height:1;margin-bottom:8px}
+  .months ul{list-style:none}
+  .months li{padding:4px 0;border-top:1px solid var(--line)}
 
-  table{width:100%;border-collapse:collapse;font-size:15px;table-layout:fixed}
-  td:first-child{overflow-wrap:anywhere}
-  td.c{width:96px}
-  td{padding:11px 4px;border-bottom:1px solid var(--line)}
-  td small{display:block;color:var(--muted);font-size:12.5px}
+  table{width:100%;border-collapse:collapse;font-size:15px}
+  td{padding:9px 4px;border-bottom:1px solid var(--line)}
   td.c{text-align:right;white-space:nowrap;font-weight:700;font-variant-numeric:tabular-nums}
-  tr.g td{background:var(--ink);color:var(--yellow);font-weight:700;font-size:13px;text-transform:uppercase;letter-spacing:.05em;padding:8px 8px}
-  tr.t td{border-top:2px solid var(--ink);border-bottom:0;font-family:var(--display);font-weight:900;font-size:28px;text-transform:uppercase;padding-top:14px}
-  .note{color:var(--muted);font-size:13.5px;margin-top:10px}
+  tr.g td{background:var(--ink);color:var(--yellow);font-weight:700;font-size:13px;text-transform:uppercase;letter-spacing:.05em;padding:8px}
+  tr.g.y td{background:var(--yellow);color:var(--ink)}
+  tr.t td{border-top:2px solid var(--ink);border-bottom:0;font-family:var(--display);font-weight:900;font-size:30px;text-transform:uppercase;padding-top:14px}
 
-  .art,.shots figure{margin-top:16px}
-  .art img,.shots img{width:100%;display:block;border:2px solid var(--ink)}
+  .art img{width:100%;display:block;border:2px solid var(--ink)}
   figcaption{font-size:12.5px;color:var(--muted);margin-top:6px}
-  .lead{margin:14px 0 4px;font-size:15.5px}
-  a{color:var(--ink)}
-  li b{font-weight:700}
-
-  .brex{margin-top:20px;border:2px solid var(--ink);background:var(--yellow);padding:16px 18px}
-  .brex h3{font-family:var(--display);font-weight:900;text-transform:uppercase;font-size:24px;line-height:1;margin-bottom:8px}
-  .brex p{font-size:14.5px}
-  .brex ol{margin:8px 0 8px 20px;font-size:14.5px}
-  .brex ol li{padding:3px 0;border:0}
-  .brex ol li::before{content:none}
-
-.tag{display:inline-block;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;border:1px solid var(--ink);padding:3px 8px 2px;margin:8px 0 4px}
-  .tag.ok{background:var(--yellow)}
+  .brexbox{border:2px solid var(--ink);background:var(--yellow);padding:16px 18px;margin-top:16px;font-size:15px}
+  .brexbox b{font-weight:700}
+  .note{color:var(--muted);font-size:13px;margin-top:12px}
   footer{border-top:1px solid var(--ink);padding-top:18px;font-size:12.5px;color:var(--muted)}
 
   @media (max-width:600px){
-    .stats strong{font-size:30px}
-    .stats div{padding:10px}
-    .months{grid-template-columns:1fr}
+    .cards,.months{grid-template-columns:1fr}
+    .legend{grid-template-columns:1fr}
   }
 </style>
 </head>
@@ -93,179 +86,112 @@
   </div>
 
   <h1>Marblism takes Atlanta</h1>
-  <p class="sub">A 3 month advertising campaign, Jan 4 to Apr 3, 2027: billboards, radio, Gwinnett Stripers baseball, PR, local influencers, a giant balloon, 3 conventions, park and coffee shop activations. $133K of marketing spend, plus $65K approved by Brex.</p>
+  <p class="sub">For 3 months, all of Atlanta sees Marblism: on highway signs, on the radio, at baseball games, in the news, and at coffee shops and conventions.</p>
 
-  <div class="stats">
-    <div><strong>$133K</strong><small>marketing spend</small></div>
-    <div><strong>$65K</strong><small>approved by Brex</small></div>
-    <div><strong>13</strong><small>weeks · Jan 4 to Apr 3</small></div>
+  <div class="total">
+    <div class="big">$133K<small>total, everything</small></div>
+    <div class="bar"><div class="b">Brex $65K</div><div class="u">Us $68K</div></div>
+    <div class="legend">
+      <div><span class="sw" style="background:var(--yellow)"></span><b>Brex pays $65K</b>Billboards + LED truck. Kasper at Brex approved it.</div>
+      <div><span class="sw" style="background:var(--ink)"></span><b>We pay $68K</b>Radio, baseball, PR, influencers and events.</div>
+    </div>
   </div>
 
   <section>
-    <h2><span class="n">01</span><span>Billboards</span><span class="cost">$60.5K</span></h2>
-    <p class="tag ok">Brex · approved by Kasper Koczab</p>
-    <p class="lead">Booked by Brex Billboard Rewards (Kasper Koczab, Head of OOH Media, and Georgia Brodie) with <b>Billups</b>, their OOH planning partner. Billups sent their Atlanta plan on Nov 30, 2026. It targets the zip codes where small business owners and real estate pros actually live and drive, scored with mobile location data (audience index, 100 = average).</p>
-    <table>
-      <tr class="g"><td>3 static bulletins · 14' × 48' · 3 cycles of 4 weeks</td><td class="c">$29,000</td></tr>
-      <tr><td><b>GA-400, Alpharetta</b> · zip 30004<small>Billups Tier 1, audience index 319, the core of the buy. $3,500 per 4 weeks.</small></td><td class="c">$10,500</td></tr>
-      <tr><td><b>Johns Creek</b> · zip 30022<small>Billups Tier 1, index 266. Medlock Bridge / State Bridge corridor. $3,000 per 4 weeks.</small></td><td class="c">$9,000</td></tr>
-      <tr><td><b>GA-400, Cumming</b> · zips 30040 / 30041<small>Billups Tier 2, index 223 and 215. Big audience, lower rates. $2,500 per 4 weeks.</small></td><td class="c">$7,500</td></tr>
-      <tr><td>Print + install, 3 vinyls<small>Billups rates are media only, so production is added here.</small></td><td class="c">$2,000</td></tr>
-      <tr class="g"><td>3 digital bulletins · 3 cycles of 4 weeks</td><td class="c">$31,500</td></tr>
-      <tr><td><b>I-285 at Perimeter Center</b><small>Office corridor Billups flagged to validate. Top of their digital range. $4,500 per 4 weeks.</small></td><td class="c">$13,500</td></tr>
-      <tr><td><b>I-75/85 Connector, Midtown</b><small>The busiest road in the city, into Midtown and Tech Square. $4,000 per 4 weeks.</small></td><td class="c">$12,000</td></tr>
-      <tr><td><b>I-85 at Suwanee</b> · zip 30024<small>Billups Tier 3, index 156. 10 minutes from Gwinnett Field, home of the Stripers. $2,000 per 4 weeks.</small></td><td class="c">$6,000</td></tr>
-    </table>
-    <p class="note">Rates sit inside Billups' Atlanta ranges per face per 4 weeks: static $1,500 to $4,500, digital $1,880 to $5,000. Billups' first plan was sized at $50K (3 static + 2 digital, about $47.6K at mid-range rates). This adds a third digital face. Exact boards come from Billups' unit-level plan once Marblism approves and they request holds. Digital faces let us swap creative mid-flight with no extra production cost.</p>
-    <figure class="art"><img src="images/billboard-centennial.jpg" alt="Billboard design: Atlanta, meet your AI employees. Marblism logo and four AI employees on yellow." loading="lazy"><figcaption>Creative: "Atlanta, meet your AI employees"</figcaption></figure>
+    <h2>What we're doing</h2>
+    <div class="cards">
+    <article class="card brex">
+      <div class="ct"><span class="num">01</span><h3>Billboards</h3><strong>$60,500</strong></div>
+      <span class="who">Brex pays</span>
+      <p>6 giant signs on the highways around Atlanta, up for 3 months.</p>
+      <details><summary>More</summary><ul><li><b>3 printed signs:</b> GA-400 in Alpharetta ($10,500), Johns Creek ($9,000), GA-400 in Cumming ($7,500). Printing them: $2,000.</li><li><b>3 digital screens:</b> I-285 at Perimeter Center ($13,500), I-75/85 Connector in Midtown ($12,000), I-85 at Suwanee ($6,000).</li><li>Billups picked these spots because that's where the most business owners and real estate agents live and drive. Each price is for 3 months.</li></ul></details>
+    </article>
+    <article class="card brex">
+      <div class="ct"><span class="num">02</span><h3>LED truck</h3><strong>$4,500</strong></div>
+      <span class="who">Brex pays</span>
+      <p>A truck with a giant screen parks outside each of our 3 conventions.</p>
+      <details><summary>More</summary><ul><li>LED Truck Media, the same team from our Chicago truck in June.</li><li>3 days × $1,500 a day, 8 hours each day.</li></ul></details>
+    </article>
+    <article class="card us">
+      <div class="ct"><span class="num">03</span><h3>Radio</h3><strong>$15,000</strong></div>
+      <span class="who">We pay</span>
+      <p>"Rachel by Marblism": a 1 minute tip for business owners, every week on WSB radio.</p>
+      <details><summary>More</summary><ul><li>95.5 WSB / AM 750, Atlanta's top news and talk station.</li><li>13 weeks, during morning and evening drive time. About $1,150 a week.</li></ul></details>
+    </article>
+    <article class="card us">
+      <div class="ct"><span class="num">04</span><h3>Baseball</h3><strong>$15,000</strong></div>
+      <span class="who">We pay</span>
+      <p>The Gwinnett Stripers (the Braves' Triple-A team) say "Marblism" on their radio games, and our sign is at the ballpark.</p>
+      <details><summary>More</summary><ul><li>Radio mentions on My Country 99.3 WCON during Stripers games.</li><li>A sign at Gwinnett Field and a Marblism night.</li><li>Home opener: Tue Mar 30, 2027 vs Norfolk. We bring the balloon.</li><li>3 months, Mar 1 to May 31.</li></ul></details>
+    </article>
+    <article class="card us">
+      <div class="ct"><span class="num">05</span><h3>PR</h3><strong>$15,000</strong></div>
+      <span class="who">We pay</span>
+      <p>Monahan PR Solutions gets Marblism into Atlanta news.</p>
+      <details><summary>More</summary><ul><li>$5,000 a month for 3 months.</li><li>Target outlets: Atlanta Business Chronicle, the AJC, Hypepotamus, WSB-TV, 11Alive, Atlanta News First.</li></ul></details>
+    </article>
+    <article class="card us">
+      <div class="ct"><span class="num">06</span><h3>Influencers</h3><strong>$9,000</strong></div>
+      <span class="who">We pay</span>
+      <p>3 Atlanta creators post about Marblism every month.</p>
+      <details><summary>More</summary><ul><li>A real estate agent, a small business coach and a local shop owner.</li><li>$1,000 per creator per month, for 3 months. Each month: 1 reel, 3 stories, 1 event.</li></ul></details>
+    </article>
+    <article class="card us">
+      <div class="ct"><span class="num">07</span><h3>Conventions</h3><strong>$6,000</strong></div>
+      <span class="who">We pay</span>
+      <p>A Marblism table at 3 business conventions, with the LED truck parked outside.</p>
+      <details><summary>More</summary><ul><li>CREATE 27, Jan 27 to 29 ($2,000).</li><li>Georgia Realtors conference, Feb 15 to 19, Marriott Marquis ($2,000).</li><li>Small Bay Summit, Mar 24, 775 Echo St NW ($2,000).</li></ul></details>
+    </article>
+    <article class="card us">
+      <div class="ct"><span class="num">08</span><h3>Coffee shops</h3><strong>$4,000</strong></div>
+      <span class="who">We pay</span>
+      <p>4 free coffee meetups for about 50 business owners each, led by Buffy Payne and Chris Gardner.</p>
+      <details><summary>More</summary><ul><li>Myth &amp; Legend Coffee, Johns Creek (Jan).</li><li>Ground &amp; Pound Coffee, Alpharetta (Feb).</li><li>Dancing Goats, Ponce City Market (Mar).</li><li>Chrome Yellow Trading Co, Old Fourth Ward (Mar, big closing).</li><li>$1,000 each for the space and coffee. Buffy and Chris lead at no cost.</li></ul></details>
+    </article>
+    <article class="card us">
+      <div class="ct"><span class="num">09</span><h3>Parks + giant balloon</h3><strong>$4,000</strong></div>
+      <span class="who">We pay</span>
+      <p>A giant yellow Marblism balloon at 2 park days and at the Stripers home opener.</p>
+      <details><summary>More</summary><ul><li>Balloon: $2,000.</li><li>Alpharetta City Center, Sat Jan 23 ($1,000).</li><li>Centennial Olympic Park, Sat Feb 20 ($1,000).</li></ul></details>
+    </article>
+    </div>
   </section>
 
   <section>
-    <h2><span class="n">02</span><span>LED truck at the conventions</span><span class="cost">$4.5K</span></h2>
-    <p class="tag ok">Brex · approved by Kasper Koczab</p>
-    <ul>
-      <li><b>LED Truck Media</b> (Cody McArdle), the same partner Brex booked for our Chicago Small Business Expo truck in June 2026.</li>
-      <li>1 truck, 1 full 8 hour day at each of the 3 conventions in section 07, parked and looping outside the venue. GPS reporting included.</li>
-      <li>3 days × $1,500 a day (Cody's Atlanta rate, quoted Nov 12, 2026).</li>
-    </ul>
+    <h2>The billboard</h2>
+    <figure class="art"><img src="images/billboard-centennial.jpg" alt="Billboard design: Atlanta, meet your AI employees. Marblism logo and four AI employees on yellow." loading="lazy"><figcaption>"Atlanta, meet your AI employees"</figcaption></figure>
   </section>
 
   <section>
-    <h2><span class="n">03</span><span>Radio: Rachel by Marblism</span><span class="cost">$25K</span></h2>
-    <p class="tag">Marketing spend · to book</p>
-    <ul>
-      <li><b>Station:</b> 95.5 WSB / AM 750 WSB, Atlanta's top news and talk station for business owners and commuters. First ask; 92.9 The Game is the backup.</li>
-      <li><b>The segment:</b> "Rachel by Marblism", a 60 second weekly tip for business owners, voiced in the style of Rachel, our AI receptionist. 13 weeks, aired during morning and evening drive.</li>
-      <li><b>Plus:</b> :30 spots and live reads around the segment, pointing to marblism.com.</li>
-      <li>About $1,900 a week for 13 weeks.</li>
-    </ul>
-  </section>
-
-  <section>
-    <h2><span class="n">04</span><span>Baseball: Gwinnett Stripers</span><span class="cost">$30K</span></h2>
-    <p class="tag">Marketing spend · to negotiate</p>
-    <ul>
-      <li><b>Team:</b> Gwinnett Stripers, Triple-A affiliate of the Atlanta Braves. Home: Gwinnett Field, Lawrenceville. Right in the Billups target area (Suwanee, Johns Creek).</li>
-      <li><b>Radio mentions:</b> "Marblism" reads on every Stripers broadcast for 3 months on My Country 99.3 WCON, with play-by-play voice Dave Lezotte. WCON is also a long-running Braves Radio Network affiliate.</li>
-      <li><b>At the ballpark:</b> outfield or concourse sign, video board spot and a Marblism Small Business Night.</li>
-      <li><b>Dates:</b> 2027 season opens Fri Mar 26 at Memphis. Home opener Tue Mar 30 vs Norfolk, which is the closing event of this campaign. The sponsorship runs 3 months, Mar 1 to May 31, so it keeps going after the billboards come down.</li>
-      <li>Package to agree with the Stripers' corporate partnerships team. Their jersey patch deal (2027 to 2030) is a bigger buy and not included.</li>
-    </ul>
-  </section>
-
-  <section>
-    <h2><span class="n">05</span><span>PR: Monahan PR Solutions</span><span class="cost">$30K</span></h2>
-    <p class="tag">Marketing spend · to sign</p>
-    <ul>
-      <li>3 month retainer, $10,000 a month, Jan to Mar 2027.</li>
-      <li><b>Targets:</b> Atlanta Business Chronicle, The Atlanta Journal-Constitution, Hypepotamus (Atlanta startup news), WSB-TV, 11Alive, Atlanta News First, plus North Fulton and Gwinnett local press.</li>
-      <li><b>Story angles:</b> AI employees for Atlanta's small businesses; local owners using Marblism; Buffy Payne and Chris Gardner on the coffee shop tour; the Stripers home opener.</li>
-      <li><b>Deliverables:</b> launch press release (week of Jan 4), media list, pitching every month, interviews booked for Marblism leadership, monthly coverage report.</li>
-    </ul>
-  </section>
-
-  <section>
-    <h2><span class="n">06</span><span>Local influencers</span><span class="cost">$15K</span></h2>
-    <p class="tag">Marketing spend · to cast</p>
-    <table>
-      <tr><td><b>Real estate agent creator</b><small>North Fulton (Alpharetta / Johns Creek). Matches Billups' real estate pro audience.</small></td><td class="c">$3,000</td></tr>
-      <tr><td><b>Small business coach</b><small>Atlanta creator who teaches owners marketing and operations.</small></td><td class="c">$3,000</td></tr>
-      <tr><td><b>Local restaurant or shop owner</b><small>Shows Rachel answering calls and booking customers in a real business.</small></td><td class="c">$3,000</td></tr>
-      <tr><td><b>Atlanta founder / tech creator</b><small>Midtown and Tech Square startup crowd.</small></td><td class="c">$3,000</td></tr>
-      <tr><td><b>Atlanta lifestyle creator</b><small>Big local reach. Covers the balloon, the parks and the Stripers home opener.</small></td><td class="c">$3,000</td></tr>
-    </table>
-    <p class="note">5 creators × $1,000 a month × 3 months. Each month: 1 reel, 3 stories and 1 event appearance. We get the rights to reuse their content in our own ads.</p>
-  </section>
-
-  <section>
-    <h2><span class="n">07</span><span>3 conventions</span><span class="cost">$13K</span></h2>
-    <p class="tag">Marketing spend · to book</p>
-    <table>
-      <tr><td><b>CREATE 27</b> · Jan 27 to 29, 2027, Atlanta<small>Faith-based entrepreneur conference: business, finances, health. Sponsor table + demo. LED truck outside.</small></td><td class="c">$4,000</td></tr>
-      <tr><td><b>Georgia Association of Realtors, Inaugural &amp; Legislative Conference</b> · Feb 15 to 19, 2027, Marriott Marquis Atlanta<small>Real estate pros from across Georgia, Billups' strongest audience. Sponsor booth + demo. LED truck outside.</small></td><td class="c">$5,000</td></tr>
-      <tr><td><b>Small Bay Summit Atlanta 2027</b> · Mar 24, 2027, Guardian Works, 775 Echo St NW<small>550 small-bay real estate owners, investors and brokers. Sponsor + demo. LED truck outside.</small></td><td class="c">$4,000</td></tr>
-    </table>
-    <p class="note">Sponsor tiers still to confirm with each organizer. The Atlanta Small Business Expo is Dec 16, 2026 at the Georgia International Convention Center, before our launch, so it's not included.</p>
-  </section>
-
-  <section>
-    <h2><span class="n">08</span><span>Giant balloon</span><span class="cost">$5K</span></h2>
-    <p class="tag">Marketing spend · to book</p>
-    <ul>
-      <li>A giant branded Marblism balloon, yellow with our AI employees on it. Impossible to miss and made for photos.</li>
-      <li>It goes up at all 3 park activations and at the Stripers home opener on Mar 30 (needs approval from the team and the city).</li>
-      <li>Rental, custom print, setup, crew and tether permits.</li>
-    </ul>
-  </section>
-
-  <section>
-    <h2><span class="n">09</span><span>Park activations</span><span class="cost">$6K</span></h2>
-    <p class="tag">Marketing spend · to permit</p>
-    <table>
-      <tr><td><b>Alpharetta City Center / Brooke Street Park</b> · Sat Jan 23<small>Billups Tier 1 zip 30004. Balloon, live demos, coffee.</small></td><td class="c">$2,000</td></tr>
-      <tr><td><b>Centennial Olympic Park</b>, Downtown · Sat Feb 20<small>Steps from the Marriott Marquis during the Realtors conference week.</small></td><td class="c">$2,000</td></tr>
-      <tr><td><b>Suwanee Town Center Park</b> · Sat Mar 27<small>Billups Tier 3 zip 30024. The weekend before the Stripers home opener.</small></td><td class="c">$2,000</td></tr>
-    </table>
-    <p class="note">$2,000 each covers permit, tent, power, signage and staff. Dates to confirm with each city.</p>
-  </section>
-
-  <section>
-    <h2><span class="n">10</span><span>Coffee shop activations</span><span class="cost">$9K</span></h2>
-    <p class="tag">Marketing spend · to book</p>
-    <table>
-      <tr><td><b>Myth &amp; Legend Coffee</b>, 1900 Everly Ln, Johns Creek<small>Jan · opening event, Buffy + Chris</small></td><td class="c">$1,500</td></tr>
-      <tr><td><b>Ground &amp; Pound Coffee</b>, Alpharetta<small>Jan · voted Best Coffee Shop in Alpharetta 2022 and 2023</small></td><td class="c">$1,500</td></tr>
-      <tr><td><b>Peach Coffee Roasters</b>, 10875 Jones Bridge Rd, Johns Creek<small>Feb · partners co-host</small></td><td class="c">$1,500</td></tr>
-      <tr><td><b>Dancing Goats Coffee Bar</b>, Ponce City Market<small>Feb · Midtown and Old Fourth Ward founders</small></td><td class="c">$1,500</td></tr>
-      <tr><td><b>The Ginger Room</b>, 61 Roswell St, Alpharetta<small>Mar · partners + influencers co-host</small></td><td class="c">$1,500</td></tr>
-      <tr><td><b>Chrome Yellow Trading Co</b>, Old Fourth Ward<small>Mar · big closing with Buffy, Chris, partners and influencers</small></td><td class="c">$1,500</td></tr>
-    </table>
-    <p class="note">About 50 business owners each. Free coffee, a short talk, a live Marblism demo. Buffy Payne (FEW ATL) and Chris Gardner lead at no cost. $1,500 covers the space buyout and coffee. Venues to confirm.</p>
-  </section>
-
-  <section>
-    <h2><span class="n">11</span><span>The 3 months</span></h2>
+    <h2>Month by month</h2>
     <div class="months">
-      <div><b>January</b>Mon Jan 4: 6 billboards, radio and PR go live. Influencers start.<br>Sat Jan 23: Alpharetta park activation.<br>Jan 27 to 29: CREATE 27 + LED truck.<br>Coffee: Myth &amp; Legend, Ground &amp; Pound.</div>
-      <div><b>February</b>Creative refresh on the 3 digital faces.<br>Feb 15 to 19: Realtors conference + LED truck.<br>Sat Feb 20: Centennial Olympic Park.<br>Coffee: Peach, Dancing Goats.</div>
-      <div><b>March</b>Mar 1: Stripers sponsorship starts.<br>Mar 24: Small Bay Summit + LED truck.<br>Mar 26: first Stripers radio broadcast.<br>Sat Mar 27: Suwanee park.<br>Tue Mar 30: Stripers home opener + balloon.<br>Coffee: Ginger Room, Chrome Yellow.<br>Apr 3: billboards end.</div>
+      <div><b>January</b><ul><li>Jan 4: billboards, radio and PR start</li><li>Jan 23: Alpharetta park + balloon</li><li>Jan 27 to 29: CREATE 27 convention + truck</li><li>Coffee meetup 1</li></ul></div>
+      <div><b>February</b><ul><li>Feb 15 to 19: Realtors convention + truck</li><li>Feb 20: Centennial Olympic Park + balloon</li><li>Coffee meetup 2</li></ul></div>
+      <div><b>March</b><ul><li>Mar 1: Stripers deal starts</li><li>Mar 24: Small Bay Summit + truck</li><li>Mar 30: Stripers home opener + balloon</li><li>Coffee meetups 3 + 4, big closing</li><li>Apr 3: billboards come down</li></ul></div>
     </div>
   </section>
 
   <section>
-    <h2><span class="n">12</span><span>Budget</span></h2>
+    <h2>The math</h2>
     <table>
-      <tr class="g"><td>Approved by Brex</td><td class="c">$65,000</td></tr>
-      <tr><td>3 static bulletins via Billups<small>Alpharetta, Johns Creek, Cumming · 3 × 4 weeks</small></td><td class="c">$27,000</td></tr>
-      <tr><td>Print + install, 3 vinyls<small></small></td><td class="c">$2,000</td></tr>
-      <tr><td>3 digital bulletins via Billups<small>Perimeter, Midtown Connector, Suwanee · 3 × 4 weeks</small></td><td class="c">$31,500</td></tr>
-      <tr><td>LED Truck Media<small>3 convention days × $1,500</small></td><td class="c">$4,500</td></tr>
-      <tr class="g"><td>Marketing spend</td><td class="c">$133,000</td></tr>
-      <tr><td>Radio: Rachel by Marblism<small>WSB, 13 weeks</small></td><td class="c">$25,000</td></tr>
-      <tr><td>Baseball: Gwinnett Stripers<small>3 months, incl. radio mentions on 99.3 WCON</small></td><td class="c">$30,000</td></tr>
-      <tr><td>PR: Monahan PR Solutions<small>3 × $10,000</small></td><td class="c">$30,000</td></tr>
-      <tr><td>Local influencers<small>5 × $1,000 × 3 months</small></td><td class="c">$15,000</td></tr>
-      <tr><td>3 conventions<small>CREATE 27 $4K · Georgia Realtors $5K · Small Bay Summit $4K</small></td><td class="c">$13,000</td></tr>
-      <tr><td>Giant balloon<small>rental, print, crew, permits</small></td><td class="c">$5,000</td></tr>
-      <tr><td>Park activations<small>3 × $2,000</small></td><td class="c">$6,000</td></tr>
-      <tr><td>Coffee shop activations<small>6 × $1,500</small></td><td class="c">$9,000</td></tr>
-      <tr><td>Hosts: Buffy Payne + Chris Gardner<small>no fee</small></td><td class="c">$0</td></tr>
-      <tr class="t"><td>Marketing spend</td><td class="c">$133,000</td></tr>
+      <tr class="g y"><td>Brex pays</td><td class="c">$65,000</td></tr>
+      <tr><td>Billboards</td><td class="c">$60,500</td></tr>
+      <tr><td>LED truck</td><td class="c">$4,500</td></tr>
+      <tr class="g"><td>We pay</td><td class="c">$68,000</td></tr>
+      <tr><td>Radio</td><td class="c">$15,000</td></tr>
+      <tr><td>Baseball</td><td class="c">$15,000</td></tr>
+      <tr><td>PR</td><td class="c">$15,000</td></tr>
+      <tr><td>Influencers</td><td class="c">$9,000</td></tr>
+      <tr><td>Conventions</td><td class="c">$6,000</td></tr>
+      <tr><td>Coffee shops</td><td class="c">$4,000</td></tr>
+      <tr><td>Parks + giant balloon</td><td class="c">$4,000</td></tr>
+      <tr class="t"><td>Total</td><td class="c">$133,000</td></tr>
     </table>
-    <p class="note">Full campaign: $198,000. Brex covers $65,000, so our marketing budget pays $133,000.</p>
-    <div class="brex">
-      <h3>How Brex pays for it</h3>
-      <p>Brex Billboard Rewards books the media for us and pays for it out of our Brex points. Kasper Koczab (Head of OOH Media, Brex) approved the spend on the billboards and the LED truck.</p>
-      <ol>
-        <li><b>Billups</b> plans and buys the 6 billboards ($60,500).</li>
-        <li><b>LED Truck Media</b> runs the truck at the 3 conventions ($4,500).</li>
-      </ol>
-      <p>We supply the creative. Billups shares specs and artwork deadlines after we approve the unit-level plan.</p>
-    </div>
-    <p class="note">Sources: Billups x Brex Atlanta OOH proposal (Nov 30, 2026); LED Truck Media Atlanta quote (Nov 12, 2026); Gwinnett Stripers 2027 schedule and WCON radio partnership (MiLB.com); organizer pages for each conference. Radio, PR, influencer, balloon, park and coffee shop prices are our planning numbers until each vendor confirms.</p>
+    <div class="brexbox"><b>How Brex pays:</b> Brex books the billboards and the truck for us and pays with our Brex points. Kasper Koczab (Head of OOH Media at Brex) approved it. Billups picks and buys the billboards. LED Truck Media brings the truck.</div>
+    <p class="note">Billboard spots and rates come from the Billups x Brex proposal (Nov 30, 2026). Truck price is LED Truck Media's quote (Nov 12, 2026). Stripers dates and radio station are from MiLB.com. Other prices are our plan until each vendor confirms.</p>
   </section>
 
-  <footer>Marblism · Atlanta activation · 2026</footer>
+  <footer>Marblism · Atlanta · 2026</footer>
 </div>
 </body>
 </html>
